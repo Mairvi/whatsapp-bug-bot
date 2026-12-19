@@ -1,0 +1,6 @@
+selenium
+flask
+python-telegram-bot
+requests
+webdriver-manager
+   
